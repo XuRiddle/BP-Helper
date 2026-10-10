@@ -1,0 +1,108 @@
+name: bp-helper
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: infra/docker/web.Dockerfile
+    ports:
+      - "127.0.0.1:${WEB_PORT:-5180}:80"
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+
+  db:
+    image: postgres:17-alpine@sha256:b0f9560a2de083e2cc7382e75f808c7381a32852a7ec49117deedb300e552b24
+    profiles: [backend]
+    environment:
+      POSTGRES_DB: bp_helper
+      POSTGRES_USER: bph_admin
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_admin_password
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    ports:
+      - "127.0.0.1:${DB_PORT:-55432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infra/postgres/init:/docker-entrypoint-initdb.d:ro
+    secrets: [db_admin_password, db_app_password]
+    networks: [database]
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bph_admin -d bp_helper"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 15s
+
+  migrate:
+    build:
+      context: .
+      dockerfile: infra/docker/api.Dockerfile
+    profiles: [backend]
+    command: ["node", "dist/migrate.js"]
+    environment:
+      PGHOST: db
+      PGPORT: "5432"
+      PGDATABASE: bp_helper
+      PGUSER: bph_admin
+      PGPASSWORD_FILE: /run/secrets/db_admin_password
+    secrets: [db_admin_password]
+    networks: [database]
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+
+  api:
+    build:
+      context: .
+      dockerfile: infra/docker/api.Dockerfile
+    profiles: [backend]
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      API_PORT: "3080"
+      PGHOST: db
+      PGPORT: "5432"
+      PGDATABASE: bp_helper
+      PGUSER: bph_app
+      PGPASSWORD_FILE: /run/secrets/db_app_password
+    secrets: [db_app_password]
+    ports:
+      - "127.0.0.1:${API_PORT:-3080}:3080"
+    networks: [default, database]
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3080/health/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 8s
+      retries: 6
+      start_period: 10s
+
+volumes:
+  pgdata:
+
+networks:
+  database:
+
+secrets:
+  db_admin_password:
+    file: ./.local/secrets/db-admin-password.txt
+  db_app_password:
+    file: ./.local/secrets/db-app-password.txt

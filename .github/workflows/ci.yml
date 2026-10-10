@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+        with:
+          version: 11.25.0
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - name: Prepare ephemeral local secrets
+        run: node scripts/setup.mjs
+      - name: Docker integration
+        run: |
+          docker compose --profile backend up -d --build --wait --wait-timeout 180
+          pnpm smoke
+          docker compose --profile backend exec -T db psql -U bph_admin -d bp_helper -v ON_ERROR_STOP=1 < scripts/verify-database.sql
+          docker compose --profile backend run --rm migrate
+      - name: Compose state on failure
+        if: failure()
+        run: docker compose --profile backend ps -a
+      - name: Stop ephemeral containers
+        if: always()
+        run: docker compose --profile backend stop

@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+
+saveExact: true
+storeDir: .local/pnpm-store
+injectWorkspacePackages: true
+
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeStrict: true
