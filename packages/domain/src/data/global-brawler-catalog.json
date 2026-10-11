@@ -1,0 +1,2878 @@
+{
+  "region": "global",
+  "checkedAt": "2026-10-11",
+  "generatedAt": "2026-10-03T16:59:28.000Z",
+  "catalogSource": {
+    "url": "https://api.brawlapi.com/v1/brawlers",
+    "sha256": "df3cf9bef6f4d84c46052082fe14c8c10a5c1cc6b7b34a41a00c435e8dee6e56"
+  },
+  "chineseSource": "https://brawlify.com/zh-cn/brawlers",
+  "provenance": [
+    {
+      "name": "characters",
+      "url": "https://api.brawlapi.com/v2/raw/csv_logic/characters",
+      "sha256": "2d95e5e3799736cbeb0196c3794eb257c7568bcc9b172b763488d31924d891d2",
+      "generatedAt": "2026-10-03T16:59:28.000Z"
+    },
+    {
+      "name": "skills",
+      "url": "https://api.brawlapi.com/v2/raw/csv_logic/skills",
+      "sha256": "a2bcca242882e95dad0845ced8e0c0f1ecb157b2ae5fb9392a064712c8f63292",
+      "generatedAt": "2026-10-03T16:59:28.000Z"
+    },
+    {
+      "name": "projectiles_logic",
+      "url": "https://api.brawlapi.com/v2/raw/csv_logic/projectiles_logic",
+      "sha256": "e17c24d079ce06298027ae890f5f22e3f7fa0250b140fe8081b91eda40eacad0",
+      "generatedAt": "2026-10-03T16:59:28.000Z"
+    }
+  ],
+  "rangeDefinition": "Primary CastingRange bands <18 / 18..27 / >=28 in source units; relative categories, not measured in-game tile ranges.",
+  "formsReview": {
+    "checkedAt": "2026-10-11",
+    "url": "https://supercell.com/en/games/brawlstars/blog/release-notes/release-notes-august-2026/",
+    "note": "September 16 fixes explicitly identify Kaze, Moe, Meg and Bonnie as changing forms; those transformations are not treated as independent summoned units."
+  },
+  "brawlers": [
+    {
+      "id": "16000110",
+      "name": "Vince",
+      "chineseName": "文斯",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "announced",
+      "releaseReview": {
+        "status": "announced",
+        "announcedAt": "2026-09-01",
+        "checkedAt": "2026-10-11",
+        "url": "https://supercell.com/en/games/brawlstars/blog/release-notes/release-notes-august-2026/",
+        "note": "Official announcement verifies Vince and his caterpillar trait. Exact regional live-unlock availability remains unverified; API released/Disabled flags may include preload."
+      },
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000109",
+      "name": "Cosmo",
+      "chineseName": "科斯莫",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": true,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000108",
+      "name": "Wendy",
+      "chineseName": "温蒂",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": true,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000107",
+      "name": "Nori",
+      "chineseName": "阿宪",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000106",
+      "name": "Bolt",
+      "chineseName": "博尔特",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000105",
+      "name": "Starr Nova",
+      "chineseName": "丝塔诺娃",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000104",
+      "name": "Damian",
+      "chineseName": "达米安",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000103",
+      "name": "Najia",
+      "chineseName": "娜吉亚",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000102",
+      "name": "Sirius",
+      "chineseName": "西里乌斯",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": true,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000101",
+      "name": "Glowy",
+      "chineseName": "格鲁伊",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000100",
+      "name": "Gigi",
+      "chineseName": "琪琪",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000099",
+      "name": "Pierce",
+      "chineseName": "皮尔斯",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000098",
+      "name": "Ziggy",
+      "chineseName": "兹奇",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000097",
+      "name": "Mina",
+      "chineseName": "蜜娜",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000096",
+      "name": "Trunk",
+      "chineseName": "桩",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000095",
+      "name": "Alli",
+      "chineseName": "鳄梨",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": true,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000094",
+      "name": "Kaze",
+      "chineseName": "风姬",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000093",
+      "name": "Jae-Yong",
+      "chineseName": "载勇",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000092",
+      "name": "Finx",
+      "chineseName": "芬克斯",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": true,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000091",
+      "name": "Lumi",
+      "chineseName": "露米",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000090",
+      "name": "Ollie",
+      "chineseName": "奥利",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000089",
+      "name": "Meeple",
+      "chineseName": "谜宝",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000088",
+      "name": "Buzz Lightyear",
+      "chineseName": "巴斯光年",
+      "role": "damage",
+      "upstream": {
+        "released": false,
+        "disabled": true
+      },
+      "status": "unavailable",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000087",
+      "name": "Juju",
+      "chineseName": "珠珠",
+      "role": "artillery",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": true,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000086",
+      "name": "Shade",
+      "chineseName": "谢德",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": true,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": true,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000085",
+      "name": "Kenji",
+      "chineseName": "健次",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000084",
+      "name": "Moe",
+      "chineseName": "阿萌",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000083",
+      "name": "Clancy",
+      "chineseName": "克兰西",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000082",
+      "name": "Berry",
+      "chineseName": "拜瑞",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000081",
+      "name": "Lily",
+      "chineseName": "莉莉",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000080",
+      "name": "Draco",
+      "chineseName": "德拉科",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000079",
+      "name": "Angelo",
+      "chineseName": "安吉洛",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": true,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000078",
+      "name": "Melodie",
+      "chineseName": "麦乐迪",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000077",
+      "name": "Larry & Lawrie",
+      "chineseName": "拉里和劳里",
+      "role": "artillery",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000076",
+      "name": "Kit",
+      "chineseName": "凯特",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000075",
+      "name": "Mico",
+      "chineseName": "米科",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000074",
+      "name": "Charlie",
+      "chineseName": "查莉",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000073",
+      "name": "Chuck",
+      "chineseName": "查克",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000072",
+      "name": "Pearl",
+      "chineseName": "珀尔",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000071",
+      "name": "Doug",
+      "chineseName": "道格",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000070",
+      "name": "Cordelius",
+      "chineseName": "科迪琉斯",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000069",
+      "name": "Hank",
+      "chineseName": "汉克",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000068",
+      "name": "Maisie",
+      "chineseName": "麦茜",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000067",
+      "name": "Willow",
+      "chineseName": "薇洛",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000066",
+      "name": "R-T",
+      "chineseName": "阿尔缇",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000065",
+      "name": "Mandy",
+      "chineseName": "曼迪",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000064",
+      "name": "Gray",
+      "chineseName": "戈雷",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000063",
+      "name": "Chester",
+      "chineseName": "切斯特",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000062",
+      "name": "Buster",
+      "chineseName": "巴斯特",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "falloff",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000061",
+      "name": "Gus",
+      "chineseName": "格斯",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000060",
+      "name": "Sam",
+      "chineseName": "山姆",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000059",
+      "name": "Otis",
+      "chineseName": "奥蒂斯",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000058",
+      "name": "Bonnie",
+      "chineseName": "邦妮",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000057",
+      "name": "Janet",
+      "chineseName": "珍妮特",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000056",
+      "name": "Eve",
+      "chineseName": "伊芙",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": true,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000054",
+      "name": "Fang",
+      "chineseName": "阿方",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000053",
+      "name": "Lola",
+      "chineseName": "萝拉",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000052",
+      "name": "Meg",
+      "chineseName": "梅格",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": true,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000051",
+      "name": "Ash",
+      "chineseName": "阿拾",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000050",
+      "name": "Griff",
+      "chineseName": "格里夫",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000049",
+      "name": "Buzz",
+      "chineseName": "巴兹",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000048",
+      "name": "Grom",
+      "chineseName": "格罗姆",
+      "role": "artillery",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000047",
+      "name": "Squeak",
+      "chineseName": "史魁克",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000046",
+      "name": "Belle",
+      "chineseName": "贝尔",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000045",
+      "name": "Stu",
+      "chineseName": "斯图",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000044",
+      "name": "Ruffs",
+      "chineseName": "拉夫",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": true,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": true,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000043",
+      "name": "Edgar",
+      "chineseName": "艾德加",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000042",
+      "name": "Byron",
+      "chineseName": "拜伦",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000041",
+      "name": "Lou",
+      "chineseName": "小罗",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000040",
+      "name": "Amber",
+      "chineseName": "琥珀",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000039",
+      "name": "Colette",
+      "chineseName": "科莱特",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000038",
+      "name": "Surge",
+      "chineseName": "瑟奇",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000037",
+      "name": "Sprout",
+      "chineseName": "芽芽",
+      "role": "artillery",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000036",
+      "name": "Nani",
+      "chineseName": "纳妮",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000035",
+      "name": "Gale",
+      "chineseName": "格尔",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": true,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000034",
+      "name": "Jacky",
+      "chineseName": "雅琪",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000032",
+      "name": "Max",
+      "chineseName": "麦克斯",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000031",
+      "name": "Mr. P",
+      "chineseName": "P先生",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000030",
+      "name": "Emz",
+      "chineseName": "艾魅",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000029",
+      "name": "Bea",
+      "chineseName": "贝亚",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000028",
+      "name": "Sandy",
+      "chineseName": "沙迪",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000027",
+      "name": "8-Bit",
+      "chineseName": "8比特",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000026",
+      "name": "Bibi",
+      "chineseName": "比比",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000025",
+      "name": "Carl",
+      "chineseName": "卡尔",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000024",
+      "name": "Rosa",
+      "chineseName": "罗莎",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000023",
+      "name": "Leon",
+      "chineseName": "里昂",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "falloff",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000022",
+      "name": "Tick",
+      "chineseName": "迪克",
+      "role": "artillery",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000021",
+      "name": "Gene",
+      "chineseName": "吉恩",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000020",
+      "name": "Frank",
+      "chineseName": "弗兰肯",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000019",
+      "name": "Penny",
+      "chineseName": "潘妮",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000018",
+      "name": "Darryl",
+      "chineseName": "达里尔",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000017",
+      "name": "Tara",
+      "chineseName": "塔拉",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000016",
+      "name": "Pam",
+      "chineseName": "帕姆",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000015",
+      "name": "Piper",
+      "chineseName": "佩佩",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "growth",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000014",
+      "name": "Bo",
+      "chineseName": "阿渤",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000013",
+      "name": "Poco",
+      "chineseName": "波克",
+      "role": "support",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000012",
+      "name": "Crow",
+      "chineseName": "黑鸦",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000011",
+      "name": "Mortis",
+      "chineseName": "莫提斯",
+      "role": "assassin",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000010",
+      "name": "El Primo",
+      "chineseName": "艾尔·普里莫",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000009",
+      "name": "Dynamike",
+      "chineseName": "爆破麦克",
+      "role": "artillery",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000008",
+      "name": "Nita",
+      "chineseName": "妮塔",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": true,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000007",
+      "name": "Jessie",
+      "chineseName": "杰西",
+      "role": "controller",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": true,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000006",
+      "name": "Barley",
+      "chineseName": "巴利",
+      "role": "artillery",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": true,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000005",
+      "name": "Spike",
+      "chineseName": "斯派克",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000004",
+      "name": "Rico",
+      "chineseName": "瑞科",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "long",
+        "indirect": false,
+        "ricochet": true,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000003",
+      "name": "Brock",
+      "chineseName": "布洛克",
+      "role": "marksman",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000002",
+      "name": "Bull",
+      "chineseName": "公牛",
+      "role": "tank",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "short",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": true,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000001",
+      "name": "Colt",
+      "chineseName": "柯尔特",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    },
+    {
+      "id": "16000000",
+      "name": "Shelly",
+      "chineseName": "雪莉",
+      "role": "damage",
+      "upstream": {
+        "released": true,
+        "disabled": false
+      },
+      "status": "released",
+      "releaseReview": null,
+      "profile": {
+        "range": "medium",
+        "indirect": false,
+        "ricochet": false,
+        "piercing": false,
+        "wallPass": false,
+        "summon": false,
+        "mobility": false,
+        "waterWalk": false,
+        "burstLine": false,
+        "multiForm": false,
+        "distanceDamage": "flat-or-unknown",
+        "generatedAt": "2026-10-03T16:59:28.000Z"
+      }
+    }
+  ]
+}

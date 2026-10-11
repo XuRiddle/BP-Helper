@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "entryId": null,
+  "region": null,
+  "patchId": null,
+  "seasonId": null,
+  "kind": null,
+  "statement": null,
+  "appliesTo": {
+    "modeIds": [],
+    "mapIds": [],
+    "brawlerIds": [],
+    "enemyIds": [],
+    "equipment": [],
+    "terrain": [],
+    "otherConditions": []
+  },
+  "failureCases": [],
+  "sourceRefs": [],
+  "permissionSourceIds": [],
+  "evidenceType": null,
+  "observations": [],
+  "confidence": null,
+  "openQuestions": [],
+  "review": {
+    "status": "pending",
+    "sourceReviewer": null,
+    "gameplayReviewer": null,
+    "reviewedAt": null
+  },
+  "checkedAt": null,
+  "recheckAfter": null,
+  "supersedes": null
+}

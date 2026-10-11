@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "status": "permission-pending",
+  "sourceId": null,
+  "title": null,
+  "url": null,
+  "rightsHolder": null,
+  "region": null,
+  "patchId": null,
+  "checkedAt": null,
+  "permission": {
+    "basis": null,
+    "termsUrl": null,
+    "evidencePrivatePath": null,
+    "validUntil": null,
+    "scopes": {
+      "manualFacts": false,
+      "structuredSummary": false,
+      "publishSummary": false,
+      "limitedQuotes": false,
+      "aiInput": false,
+      "rag": false,
+      "modelTraining": false,
+      "images": false,
+      "commercialUse": false
+    },
+    "attribution": null,
+    "shareAlike": null,
+    "withdrawalTerms": null,
+    "notes": []
+  },
+  "review": {
+    "rightsReviewer": null,
+    "status": "pending"
+  }
+}
